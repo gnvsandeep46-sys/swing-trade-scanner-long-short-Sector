@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+*.token
+access_token.txt
+fyers_credentials.json
